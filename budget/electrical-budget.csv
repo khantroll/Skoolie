@@ -1,0 +1,18 @@
+Item,Applies to,Qty,Low each,High each,Low total,High total,Basis,Notes
+"Solar panels, ~400 W residential",Both,9,150,300,1350,2700,Looked up,"Full-size panels, flat-mounted on raised roof; 3.2-4 kW total"
+"Roof mounts, PV wire, combiner, fuses",Both,1,1000,1800,1000,1800,Estimate,
+"Inverter/charger, 48 V 6 kW, 120 V or split-phase out",Both,1,450,1500,450,1500,Looked up,Many cheap units output 220/230 V only: avoid those
+"50 A shore inlet, AC panel, breakers, DC distribution",Both,1,600,1200,600,1200,Estimate,
+"Battery monitor, temp sensors, cellular alerts",Both,1,150,500,150,500,Estimate,Dog-safety monitoring
+Engine charging (2nd alternator or DC-DC),Both,1,500,1500,500,1500,Estimate,
+Inverter generator (backup),Both,1,600,1200,600,1200,Estimate,"For hot, cloudy days with the dogs aboard"
+"Mini-split, 12k BTU, 115 V",Both,1,520,950,520,950,Looked up,Dogs' AC; also heats on shore power
+Diesel air heater,Both,1,200,1900,200,1900,Looked up,Low = budget no-name; high = Espar/Webasto kit. Burns bus diesel
+Large toaster/convection oven,Both,1,100,250,100,250,Estimate,Runs on inverter in short bursts
+48 V 5.12 kWh server-rack battery,Propane,3,800,1500,2400,4500,Looked up,15 kWh bank; self-heating units cost more
+2-burner propane cooktop,Propane,1,150,300,150,300,Estimate,
+Propane tankless water heater,Propane,1,220,600,220,600,Looked up,
+"Propane tanks, regulator, hard line, LP detector",Propane,1,400,800,400,800,Estimate,
+48 V 5.12 kWh server-rack battery,Electric,4,800,1500,3200,6000,Looked up,20 kWh bank for cooking + hot water loads
+2-burner induction cooktop,Electric,1,100,300,100,300,Estimate,
+"Electric water heater, 6-10 gal",Electric,1,300,600,300,600,Estimate,Roughly 2-4 kWh/day for 3 adults
